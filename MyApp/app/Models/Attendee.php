@@ -11,11 +11,8 @@ class Attendee extends Model
     //
     use HasFactory; 
     protected $fillable = [
-        'name',
-        'age',
         'user_id',
-        'event_id',
-    ];
+     ];
 
     public function user(): BelongsTo
     {
