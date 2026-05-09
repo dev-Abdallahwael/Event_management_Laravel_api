@@ -1,0 +1,1 @@
+A RESTful Event Management API built with Laravel featuring authentication, event CRUD operations, validation, and structured API responses. Designed for integration with web and mobile applications such as React Native apps.
